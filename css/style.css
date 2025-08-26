@@ -1,0 +1,74 @@
+@import url('https://fonts.googleapis.com/css2?family=Edu+NSW+ACT+Cursive:wght@400..700&display=swap');
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    background-color: #ebebeb; 
+    color: #333; 
+    background-image: url(https://www.oguiademilao.com/wp-content/uploads/2016/08/Pizzarias-em-Mil%C3%A3o-Briscola-Pizza-em-Mil%C3%A3o.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.começo {
+    background-color: #d1413a; 
+    color: #fff;
+    padding: 10px 0;
+    text-align: center;
+    margin: 0;
+    font-family: 'Edu NSW ACT Cursive', cursive;
+}
+
+.conteudo {
+    max-width: 800px;
+    margin: 20px auto;
+    padding: 0 20px;
+}
+
+.secao {
+    background-color: #fff;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 30px; 
+    box-shadow: 0 8px 8px rgba(0, 0, 0, 0.1); 
+}
+
+.figura {
+    margin: 20px 0;
+    text-align: center;
+}
+
+.imagem {
+    max-width: 100%; 
+    height: auto;
+    border-radius: 8px;
+    border: 15px solid white;
+
+}
+
+.baixo {
+    font-style: italic;
+    margin-top: 10px;
+    color: #666;
+}
+
+.sla {
+    color: #d1413a;
+    border-bottom: 2px solid #d1413a;
+    padding-bottom: 10px;
+}
+
+.fim {
+    background-color: #333; 
+    color: #fff;
+    text-align: center;
+    padding: 5px 0;
+    position: relative; 
+    width: 100%;
+    margin-top: 5px;
+}
+background-image{
+    filter: blur(3000px);
+}
